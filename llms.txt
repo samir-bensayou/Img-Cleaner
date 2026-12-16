@@ -1,0 +1,36 @@
+# Image Cleaner
+
+> Image Cleaner is a free, open-source (MIT) web tool that compresses, resizes, watermarks and renames images in bulk and removes their metadata. It runs entirely in the browser, so photos are never uploaded.
+
+- App: https://imgcleaner.vercel.app/
+- Source: https://github.com/samir-bensayou/imgcleaner
+
+## FAQ
+
+### Are my photos uploaded to a server?
+No. Image Cleaner reads and processes every file on your own device.
+
+### How do I remove EXIF data and GPS location from a photo?
+Add the photo to Image Cleaner and download the result. The image is redrawn, so EXIF, GPS, camera, XMP and IPTC data are not copied to the new file.
+
+### How can I compress many images at once?
+Turn on Compress, drop all your files, pick Light, Balanced or Strong, then download the ZIP.
+
+### Does compression lower the quality?
+It can. Light keeps every color in PNG files. Balanced and Strong shrink files further, and Strong may show banding in smooth gradients. Use Before / after to check.
+
+### Which size should I use for social media?
+Presets include 1080×1080 (square), 1080×1350 (portrait), 1080×1920 (story), 1200×630 (link preview) and 1920×1080 (landscape).
+
+### Can I rename images in bulk?
+Yes. Type your keywords and each file is named from them, with a number or short code when a keyword repeats.
+
+### Which formats are supported?
+You can export JPG, PNG and WebP. Animated images are saved as a single still frame.
+
+### Does it work offline?
+Yes, after the first visit in a browser that supports offline web apps.
+
+### Is Image Cleaner free?
+Yes. It needs no account and its source code is public under the MIT license.
+
